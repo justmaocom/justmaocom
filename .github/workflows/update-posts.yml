@@ -1,4 +1,4 @@
-name: Update recent posts
+name: Update profile README
 
 on:
   schedule:
@@ -15,10 +15,32 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: python3 scripts/test_update_posts.py
       - run: python3 scripts/update_posts.py
-      - name: Commit if the list changed
+      # The public github-readme-stats instance is paused, so render the cards here.
+      # core_version is pinned because the action otherwise installs the latest 2.x at run time.
+      - name: Stats card (light)
+        if: ${{ !cancelled() }}
+        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        with:
+          card: stats
+          options: username=justmaocom&show_icons=true&hide=stars,contribs&show=prs_merged,prs_merged_percentage&hide_rank=true&custom_title=GitHub%20activity&hide_border=true&bg_color=f7f5ef&title_color=171717&text_color=55524d&icon_color=171717&card_width=440
+          path: assets/stats-light.svg
+          core_version: 2.3.1
+          fail_on_error: true
+      - name: Stats card (dark)
+        if: ${{ !cancelled() }}
+        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        with:
+          card: stats
+          options: username=justmaocom&show_icons=true&hide=stars,contribs&show=prs_merged,prs_merged_percentage&hide_rank=true&custom_title=GitHub%20activity&hide_border=true&bg_color=1c1b19&title_color=f2efe8&text_color=a8a39a&icon_color=f2efe8&card_width=440
+          path: assets/stats-dark.svg
+          core_version: 2.3.1
+          fail_on_error: true
+      - name: Commit if anything changed
+        if: ${{ !cancelled() }}
         run: |
-          git diff --quiet README.md && exit 0
+          git add README.md assets/stats-light.svg assets/stats-dark.svg
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update recent posts" README.md
+          git commit -m "Update recent posts and stats"
           git push
