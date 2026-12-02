@@ -33,11 +33,11 @@ Most posts start from a concrete question. I link to the original sources, note 
 ## Recent posts
 
 <!-- posts:start -->
+- [Claude Code Subagents vs Agent Teams vs Dynamic Workflows](https://justmao.com/en/posts/claude-code-subagents-agent-teams-workflows/) · 2026-12-01
+- [What Claude Code and Codex Run When You Open an Untrusted Repo](https://justmao.com/en/posts/claude-code-codex-untrusted-repo/) · 2026-12-01
 - [SkillEvaluator Tutorial: Check a Skill Before You Ship It](https://justmao.com/en/posts/skillevaluator-check-skill-before-publish/) · 2026-11-30
 - [Claude Code Tutorial: Hooks, Sandbox, Plugins, Worktrees](https://justmao.com/en/posts/claude-code-complete-guide/) · 2026-11-29
 - [Cloudflare AI Search Setup: Add Semantic Search to Your Website](https://justmao.com/en/posts/cloudflare-ai-search-site-search/) · 2026-11-29
-- [mattpocock/skills vs pstack: Which Skill Pack to Install](https://justmao.com/en/posts/mattpocock-skills-vs-pstack/) · 2026-11-24
-- [Codex Security Tutorial: Scan Your Own Repo With cs scan](https://justmao.com/en/posts/codex-security-cs-scan-repo/) · 2026-11-24
 <!-- posts:end -->
 
 More in the [archives](https://justmao.com/en/archives/).
