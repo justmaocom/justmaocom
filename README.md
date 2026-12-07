@@ -33,11 +33,11 @@ Most posts start from a concrete question. I link to the original sources, note 
 ## Recent posts
 
 <!-- posts:start -->
+- [Chrome DevTools MCP: AI Performance Traces, Telemetry Off](https://justmao.com/en/posts/chrome-devtools-mcp-performance-trace/) · 2026-12-07
+- [Is Your Server Affected by a CVE? How to Check and Patch](https://justmao.com/en/posts/cve-affected-check-patch-priority/) · 2026-12-07
 - [claude-mem Install Guide: Privacy, Telemetry, Uninstall](https://justmao.com/en/posts/claude-mem-install-privacy/) · 2026-12-04
 - [npx skills add Tutorial: Review Skills Before You Install](https://justmao.com/en/posts/npx-skills-add-install-review/) · 2026-12-03
 - [Cloudflare security-audit: Audit Your Repo in 6 Phases](https://justmao.com/en/posts/cloudflare-security-audit-skill/) · 2026-12-02
-- [Claude Code Agent Teams vs Subagents vs Dynamic Workflows](https://justmao.com/en/posts/claude-code-subagents-agent-teams-workflows/) · 2026-12-01
-- [What Claude Code and Codex Run When You Open an Untrusted Repo](https://justmao.com/en/posts/claude-code-codex-untrusted-repo/) · 2026-12-01
 <!-- posts:end -->
 
 More in the [archives](https://justmao.com/en/archives/).
