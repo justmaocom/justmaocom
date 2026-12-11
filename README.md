@@ -33,11 +33,11 @@ Most posts start from a concrete question. I link to the original sources, note 
 ## Recent posts
 
 <!-- posts:start -->
+- [herdr Plugins Tested: Read reviewr's Build Script First](https://justmao.com/en/posts/herdr-plugins/) · 2026-12-10
+- [Superpowers for Claude Code: v7 Install and Full Workflow](https://justmao.com/en/posts/superpowers-claude-code-tutorial/) · 2026-12-10
 - [herdr vs Claude Squad vs Agent of Empires: Hands-On Test](https://justmao.com/en/posts/herdr-vs-claude-squad/) · 2026-12-09
 - [Codex CLI Tutorial: Sandbox, Approvals, Rules, codex exec](https://justmao.com/en/posts/codex-cli-complete-guide/) · 2026-12-08
 - [Chrome DevTools MCP: AI Performance Traces, Telemetry Off](https://justmao.com/en/posts/chrome-devtools-mcp-performance-trace/) · 2026-12-07
-- [Is Your Server Affected by a CVE? How to Check and Patch](https://justmao.com/en/posts/cve-affected-check-patch-priority/) · 2026-12-07
-- [claude-mem Install Guide: Privacy, Telemetry, Uninstall](https://justmao.com/en/posts/claude-mem-install-privacy/) · 2026-12-04
 <!-- posts:end -->
 
 More in the [archives](https://justmao.com/en/archives/).
