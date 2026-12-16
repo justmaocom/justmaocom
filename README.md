@@ -33,11 +33,11 @@ Most posts start from a concrete question. I link to the original sources, note 
 ## Recent posts
 
 <!-- posts:start -->
+- [Claude Plugin Eval: A TDD Skill vs a No-Plugin Baseline](https://justmao.com/en/posts/claude-code-plugin-eval/) · 2026-12-16
 - [Claude Code /eval-builder Hands-On: 10 of 11 Bugs Caught](https://justmao.com/en/posts/claude-code-eval-builder/) · 2026-12-15
 - [Claude Code /goal in Auto Mode: When Unattended Runs Stop](https://justmao.com/en/posts/claude-code-auto-mode-goal/) · 2026-12-14
 - [Addy Osmani's agent-skills Tutorial: From Spec to Ship](https://justmao.com/en/posts/addyosmani-agent-skills-tutorial/) · 2026-12-11
 - [herdr Plugins Tested: Read reviewr's Build Script First](https://justmao.com/en/posts/herdr-plugins/) · 2026-12-10
-- [Superpowers for Claude Code: v7 Install and Full Workflow](https://justmao.com/en/posts/superpowers-claude-code-tutorial/) · 2026-12-10
 <!-- posts:end -->
 
 More in the [archives](https://justmao.com/en/archives/).
