@@ -1,16 +1,16 @@
 <a href="https://justmao.com/en/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="JustMao. Start with a question, write down the answer: question, sources, version checked, answer." src="assets/banner-light.svg" width="100%">
+    <img alt="Hi, I’m JustMao. I’m a software engineer working on AI platforms and RAG. I write about using coding agents in real projects, security, and open-source tools." src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://justmao.com/en/"><img alt="Blog justmao.com" src="https://img.shields.io/badge/Blog-justmao.com-eee9dc?style=flat-square&logo=jekyll&logoColor=white&labelColor=171717"></a>
-  <a href="https://justmao.com/en/archives/"><img alt="Post count" src="https://img.shields.io/badge/dynamic/xml?url=https%3a%2f%2fjustmao.com%2fsitemap.xml&query=count%28%2f%2f%2a%5blocal-name%28%29%3d%27loc%27%5d%5bcontains%28.%2c%27%2fposts%2f%27%29%5d%29&label=Posts&suffix=+in+3+languages&color=eee9dc&labelColor=171717&style=flat-square&logo=googledocs&logoColor=white"></a>
-  <a href="https://x.com/justmaocom"><img alt="X @justmaocom" src="https://img.shields.io/badge/X-%40justmaocom-eee9dc?style=flat-square&logo=x&logoColor=white&labelColor=171717"></a>
-  <a href="https://justmao.com/en/feed.xml"><img alt="RSS feed" src="https://img.shields.io/badge/RSS-feed.xml-eee9dc?style=flat-square&logo=rss&logoColor=white&labelColor=171717"></a>
-  <a href="mailto:contact@justmao.com"><img alt="Email contact@justmao.com" src="https://img.shields.io/badge/Email-contact%40justmao.com-eee9dc?style=flat-square&labelColor=171717"></a>
+  <a href="https://justmao.com/en/"><img alt="Blog justmao.com" src="https://img.shields.io/badge/Blog-justmao.com-fef3ea?style=flat-square&logo=jekyll&logoColor=white&labelColor=212122"></a>
+  <a href="https://justmao.com/en/archives/"><img alt="Post count" src="https://img.shields.io/badge/dynamic/xml?url=https%3a%2f%2fjustmao.com%2fsitemap.xml&query=count%28%2f%2f%2a%5blocal-name%28%29%3d%27loc%27%5d%5bcontains%28.%2c%27%2fposts%2f%27%29%5d%29&label=Posts&suffix=+in+3+languages&color=fef3ea&labelColor=212122&style=flat-square&logo=googledocs&logoColor=white"></a>
+  <a href="https://x.com/justmaocom"><img alt="X @justmaocom" src="https://img.shields.io/badge/X-%40justmaocom-fef3ea?style=flat-square&logo=x&logoColor=white&labelColor=212122"></a>
+  <a href="https://justmao.com/en/feed.xml"><img alt="RSS feed" src="https://img.shields.io/badge/RSS-feed.xml-fef3ea?style=flat-square&logo=rss&logoColor=white&labelColor=212122"></a>
+  <a href="mailto:contact@justmao.com"><img alt="Email contact@justmao.com" src="https://img.shields.io/badge/Email-contact%40justmao.com-fef3ea?style=flat-square&labelColor=212122"></a>
 </p>
 
 <p align="center">
@@ -19,8 +19,8 @@
     <img alt="GitHub activity: commits, pull requests, and issues" src="assets/stats-light.svg" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=justmaocom&hide_border=true&background=1c1b19&ring=f2efe8&fire=f2efe8&currStreakNum=f2efe8&sideNums=f2efe8&currStreakLabel=f2efe8&sideLabels=a8a39a&dates=a8a39a&stroke=4a4740&card_width=440">
-    <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=justmaocom&hide_border=true&background=f7f5ef&ring=171717&fire=171717&currStreakNum=171717&sideNums=171717&currStreakLabel=171717&sideLabels=55524d&dates=55524d&stroke=d8d2c4&card_width=440" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=justmaocom&background=1c1c1f&ring=f77730&fire=f77730&currStreakNum=fcf8f1&sideNums=fcf8f1&currStreakLabel=fcf8f1&sideLabels=d7d3ce&dates=aeaaa6&stroke=3c3b3d&border=aeaaa6&border_radius=0&card_width=440">
+    <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=justmaocom&background=fffefa&ring=f77730&fire=f77730&currStreakNum=212122&sideNums=212122&currStreakLabel=212122&sideLabels=464644&dates=686764&stroke=e0dfdb&border=686764&border_radius=0&card_width=440" width="49%">
   </picture>
 </p>
 
@@ -33,11 +33,11 @@ Most posts start from a concrete question. I link to the original sources, note 
 ## Recent posts
 
 <!-- posts:start -->
+- [herdr Series Guide: Five Posts and Where to Start](https://justmao.com/en/posts/herdr-series-guide/) · 2026-12-18
 - [herdr Agent Skill Tested: Did It Stop Outside herdr?](https://justmao.com/en/posts/herdr-agent-skill/) · 2026-12-16
 - [Claude Plugin Eval: A TDD Skill vs a No-Plugin Baseline](https://justmao.com/en/posts/claude-code-plugin-eval/) · 2026-12-16
 - [Claude Code /eval-builder Hands-On: 10 of 11 Bugs Caught](https://justmao.com/en/posts/claude-code-eval-builder/) · 2026-12-15
 - [Claude Code /goal in Auto Mode: When Unattended Runs Stop](https://justmao.com/en/posts/claude-code-auto-mode-goal/) · 2026-12-14
-- [Addy Osmani's agent-skills Tutorial: From Spec to Ship](https://justmao.com/en/posts/addyosmani-agent-skills-tutorial/) · 2026-12-11
 <!-- posts:end -->
 
 More in the [archives](https://justmao.com/en/archives/).

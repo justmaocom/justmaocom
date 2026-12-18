@@ -22,7 +22,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
         with:
           card: stats
-          options: username=justmaocom&show_icons=true&hide=stars,contribs&show=prs_merged,prs_merged_percentage&hide_rank=true&custom_title=GitHub%20activity&hide_border=true&bg_color=f7f5ef&title_color=171717&text_color=55524d&icon_color=171717&card_width=440
+          options: username=justmaocom&show_icons=true&hide=stars,contribs&show=prs_merged,prs_merged_percentage&hide_rank=true&custom_title=GitHub%20activity&bg_color=fffefa&title_color=212122&text_color=464644&icon_color=b7400b&border_color=686764&border_radius=0&card_width=440
           path: assets/stats-light.svg
           core_version: 2.3.1
           fail_on_error: true
@@ -31,7 +31,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
         with:
           card: stats
-          options: username=justmaocom&show_icons=true&hide=stars,contribs&show=prs_merged,prs_merged_percentage&hide_rank=true&custom_title=GitHub%20activity&hide_border=true&bg_color=1c1b19&title_color=f2efe8&text_color=a8a39a&icon_color=f2efe8&card_width=440
+          options: username=justmaocom&show_icons=true&hide=stars,contribs&show=prs_merged,prs_merged_percentage&hide_rank=true&custom_title=GitHub%20activity&bg_color=1c1c1f&title_color=fcf8f1&text_color=d7d3ce&icon_color=ffa975&border_color=aeaaa6&border_radius=0&card_width=440
           path: assets/stats-dark.svg
           core_version: 2.3.1
           fail_on_error: true
