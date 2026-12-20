@@ -32,11 +32,11 @@ Most posts start from a concrete question. I link to the original sources, note 
 ## Recent posts
 
 <!-- posts:start -->
+- [OpenSpec 2.0 Tutorial: From Propose to Archive, and How the Spec Grows](https://justmao.com/en/posts/openspec-claude-code-tutorial/) · 2026-12-20
 - [herdr Series Guide: Five Posts and Where to Start](https://justmao.com/en/posts/herdr-series-guide/) · 2026-12-18
 - [herdr Agent Skill Tested: Did It Stop Outside herdr?](https://justmao.com/en/posts/herdr-agent-skill/) · 2026-12-16
 - [Claude Plugin Eval: A TDD Skill vs a No-Plugin Baseline](https://justmao.com/en/posts/claude-code-plugin-eval/) · 2026-12-16
 - [Claude Code /eval-builder Hands-On: 10 of 11 Bugs Caught](https://justmao.com/en/posts/claude-code-eval-builder/) · 2026-12-15
-- [Claude Code /goal in Auto Mode: When Unattended Runs Stop](https://justmao.com/en/posts/claude-code-auto-mode-goal/) · 2026-12-14
 <!-- posts:end -->
 
 More in the [blog](https://justmao.com/en/blog/).
