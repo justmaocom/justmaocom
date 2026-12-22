@@ -32,11 +32,11 @@ Most posts start from a concrete question. I link to the original sources, note 
 ## Recent posts
 
 <!-- posts:start -->
+- [LeaderboardCoup: Check Your skills.sh Installs for Malware](https://justmao.com/en/posts/skills-sh-leaderboardcoup-check/) · 2026-12-22
+- [Doufu: Turn a Photo Into a Lunar New Year Doufang With Claude Code or Codex](https://justmao.com/en/posts/doufu-doufang-red-envelope/) · 2026-12-22
+- [Compound Engineering Plugin Tutorial: Install It and Write the Lesson Back](https://justmao.com/en/posts/compound-engineering-claude-code-tutorial/) · 2026-12-21
 - [Claude Code Code Mode Tested: Not Faster, 40–59% Fewer Input Tokens](https://justmao.com/en/posts/claude-code-code-mode/) · 2026-12-21
 - [OpenSpec 2.0 Tutorial: From Propose to Archive, and How the Spec Grows](https://justmao.com/en/posts/openspec-claude-code-tutorial/) · 2026-12-20
-- [herdr Series Guide: Five Posts and Where to Start](https://justmao.com/en/posts/herdr-series-guide/) · 2026-12-18
-- [herdr Agent Skill Tested: Did It Stop Outside herdr?](https://justmao.com/en/posts/herdr-agent-skill/) · 2026-12-16
-- [Claude Plugin Eval: A TDD Skill vs a No-Plugin Baseline](https://justmao.com/en/posts/claude-code-plugin-eval/) · 2026-12-16
 <!-- posts:end -->
 
 More in the [blog](https://justmao.com/en/blog/).
