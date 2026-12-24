@@ -32,11 +32,11 @@ Most posts start from a concrete question. I link to the original sources, note 
 ## Recent posts
 
 <!-- posts:start -->
+- [Mac vs Linux Commands: What Still Breaks on macOS 27](https://justmao.com/en/posts/mac-linux-command-differences/) · 2026-12-24
+- [Codex vs Claude Code: Same Bug, Three Runs Each, Compared](https://justmao.com/en/posts/claude-code-vs-codex-hands-on-comparison/) · 2026-12-24
+- [sleepytoken Tested: Booked for 6 Hours, Done in 5 Minutes](https://justmao.com/en/posts/sleepytoken-overnight-claude-code-codex/) · 2026-12-24
 - [Claude Code Effort Levels: Same Fix, but High Found More](https://justmao.com/en/posts/claude-code-effort-levels/) · 2026-12-22
 - [LeaderboardCoup: Check Your skills.sh Installs for Malware](https://justmao.com/en/posts/skills-sh-leaderboardcoup-check/) · 2026-12-22
-- [Doufu: Turn a Photo Into a Lunar New Year Doufang With Claude Code or Codex](https://justmao.com/en/posts/doufu-doufang-red-envelope/) · 2026-12-22
-- [Compound Engineering Plugin Tutorial: Install It and Write the Lesson Back](https://justmao.com/en/posts/compound-engineering-claude-code-tutorial/) · 2026-12-21
-- [Claude Code Code Mode Tested: Not Faster, 40–59% Fewer Input Tokens](https://justmao.com/en/posts/claude-code-code-mode/) · 2026-12-21
 <!-- posts:end -->
 
 More in the [blog](https://justmao.com/en/blog/).
