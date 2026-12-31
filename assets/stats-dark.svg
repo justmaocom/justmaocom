@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">GitHub activity, Rank: B</title>
-        <desc id="descId">Total Commits  (last year) : 1217, Total PRs: 329, Total PRs Merged: 329, Merged PRs Percentage: 100.00, Total Issues: 43</desc>
+        <desc id="descId">Total Commits  (last year) : 1235, Total PRs: 333, Total PRs Merged: 333, Merged PRs Percentage: 100.00, Total Issues: 43</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 132.46972076693038;
+        stroke-dashoffset: 132.36446417133664;
       }
     }
   
@@ -173,7 +173,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >329</text>
+      >333</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -188,7 +188,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >329</text>
+      >333</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
